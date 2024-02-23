@@ -16,8 +16,6 @@ echo \
   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 sudo apt-get update
 
-https://docs.docker.com/engine/install/debian/
-
 **Step 2**
 
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
@@ -27,3 +25,5 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin 
 Verify that the installation is successful by running the hello-world image:
 
  sudo docker run hello-world
+
+https://docs.docker.com/engine/install/debian/
